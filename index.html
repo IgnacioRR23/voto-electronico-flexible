@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Protocolo de Voto Electrónico Flexible — D. A. López García (2016)</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <header class="topbar">
+      <div class="topbar-title-group">
+        <span class="badge-paper">Demostración Pedagógica · D. A. López García (2016)</span>
+        <h1>Esquema de Votación Electrónica Flexible para Herramientas de Debate</h1>
+      </div>
+      <div class="topbar-actions">
+        <button id="btn-reset" type="button" class="btn btn-ghost btn-sm" title="Reiniciar simulación desde la Fase 1">
+          Reiniciar demo
+        </button>
+      </div>
+    </header>
+
+    <nav id="progress-bar" class="progress-bar" aria-label="Fases del protocolo"></nav>
+
+    <main id="phase-view" class="phase-view" aria-live="polite"></main>
+
+    <aside id="phase-note" class="phase-note" aria-label="Nota criptográfica de la fase"></aside>
+  </div>
+
+  <script src="crypto.js"></script>
+  <script src="protocol.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
