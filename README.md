@@ -4,7 +4,7 @@ Demostración pedagógica e interactiva en el navegador del protocolo de voto el
 
 ## Aviso de uso académico
 
-> **Nota:** Este proyecto es un prototipo pedagógico (implementación generada por IA) desarrollado para la **Universidad de Sevilla (2026)**. Utiliza claves RSA reducidas (**320 / 264 bits**) para agilizar la demostración en el navegador y funciona 100 % en el lado del cliente con participantes ficticios. **No debe utilizarse en votaciones reales.**
+> **Nota:** Trabajo académico realizado por estudiantes (implementación generada por IA) en la **Universidad de Sevilla (2026)**; no es una herramienta oficial de la universidad. Utiliza claves RSA reducidas (**320 / 264 bits**) para agilizar la demostración en el navegador y funciona 100 % en el lado del cliente con participantes ficticios. **No debe utilizarse en votaciones reales.**
 
 ## Archivos del proyecto
 
