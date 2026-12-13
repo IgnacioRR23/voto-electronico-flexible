@@ -50,14 +50,15 @@ sup {
   line-height: 0;
   position: relative;
   vertical-align: baseline;
+  margin-left: -0.04em;
 }
 
 sup {
-  top: -0.45em;
+  top: -0.35em;
 }
 
 sub {
-  bottom: -0.22em;
+  bottom: -0.14em;
 }
 
 .math-mean {
